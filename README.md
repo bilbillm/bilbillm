@@ -29,14 +29,61 @@
 ### 技术栈 | Tech Stack
 
 <p align="center">
+  <em>其实我只会 ChatGPT + Claude XD。下面这些大多是它俩会的。</em><br>
+  <em>My real core stack is ChatGPT + Claude XD. The rest is mostly what they can drive.</em>
+</p>
+
+<p align="center">
+  <a href="https://chatgpt.com">
+    <img src="https://img.shields.io/badge/-ChatGPT-2d333b?style=flat&logo=openai&logoColor=adbac7&labelColor=22272e" alt="ChatGPT">
+  </a>
+  <a href="https://claude.ai">
+    <img src="https://img.shields.io/badge/-Claude-2d333b?style=flat&logo=anthropic&logoColor=adbac7&labelColor=22272e" alt="Claude">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://vuejs.org">
+    <img src="https://img.shields.io/badge/-Vue%203-2d333b?style=flat&logo=vuedotjs&logoColor=adbac7&labelColor=22272e" alt="Vue 3">
+  </a>
+  <a href="https://www.typescriptlang.org">
+    <img src="https://img.shields.io/badge/-TypeScript-2d333b?style=flat&logo=typescript&logoColor=adbac7&labelColor=22272e" alt="TypeScript">
+  </a>
+  <a href="https://vite.dev">
+    <img src="https://img.shields.io/badge/-Vite-2d333b?style=flat&logo=vite&logoColor=adbac7&labelColor=22272e" alt="Vite">
+  </a>
   <a href="https://www.python.org">
     <img src="https://img.shields.io/badge/-Python-2d333b?style=flat&logo=python&logoColor=adbac7&labelColor=22272e" alt="Python">
+  </a>
+  <a href="https://fastapi.tiangolo.com">
+    <img src="https://img.shields.io/badge/-FastAPI-2d333b?style=flat&logo=fastapi&logoColor=adbac7&labelColor=22272e" alt="FastAPI">
+  </a>
+  <a href="https://nodejs.org">
+    <img src="https://img.shields.io/badge/-Node.js-2d333b?style=flat&logo=nodedotjs&logoColor=adbac7&labelColor=22272e" alt="Node.js">
+  </a>
+  <a href="https://expressjs.com">
+    <img src="https://img.shields.io/badge/-Express-2d333b?style=flat&logo=express&logoColor=adbac7&labelColor=22272e" alt="Express">
+  </a>
+  <a href="https://react.dev">
+    <img src="https://img.shields.io/badge/-React-2d333b?style=flat&logo=react&logoColor=adbac7&labelColor=22272e" alt="React">
+  </a>
+  <a href="https://nextjs.org">
+    <img src="https://img.shields.io/badge/-Next.js-2d333b?style=flat&logo=nextdotjs&logoColor=adbac7&labelColor=22272e" alt="Next.js">
   </a>
   <a href="https://www.java.com">
     <img src="https://img.shields.io/badge/-Java-2d333b?style=flat&logo=openjdk&logoColor=adbac7&labelColor=22272e" alt="Java">
   </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API">
-    <img src="https://img.shields.io/badge/Web-Socket-2d333b?style=flat&logoColor=adbac7&labelColor=22272e" alt="WebSocket">
+  <a href="https://learn.microsoft.com/dotnet/csharp/">
+    <img src="https://img.shields.io/badge/-C%23-2d333b?style=flat&logo=csharp&logoColor=adbac7&labelColor=22272e" alt="C#">
+  </a>
+  <a href="https://go.dev">
+    <img src="https://img.shields.io/badge/-Go-2d333b?style=flat&logo=go&logoColor=adbac7&labelColor=22272e" alt="Go">
+  </a>
+  <a href="https://www.docker.com">
+    <img src="https://img.shields.io/badge/-Docker-2d333b?style=flat&logo=docker&logoColor=adbac7&labelColor=22272e" alt="Docker">
+  </a>
+  <a href="https://playwright.dev">
+    <img src="https://img.shields.io/badge/-Playwright-2d333b?style=flat&logo=playwright&logoColor=adbac7&labelColor=22272e" alt="Playwright">
   </a>
 </p>
 
@@ -77,11 +124,4 @@
 </p>
 <p align="center">
   📷 Photography (Nikon Landscape Enthusiast) · 🧠 Psychoanalysis (Lacanian) · 🕶️ VRChat
-</p>
-
----
-
-<!-- Sponsor / 赞助 -->
-<p align="center">
-  ☕ <a href="https://afdian.com/a/lumoren">赞助我 | Sponsor Me</a>
 </p>
