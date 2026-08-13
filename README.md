@@ -108,8 +108,12 @@
 
 <!-- GitHub Stats / GitHub 统计 -->
 ### GitHub 统计 | GitHub Stats
-[![GitHub Roast 评分徽章](https://githubroast.dev/api/badge/bilbillm)](https://githubroast.dev/u/bilbillm)
-[![GitHub Roast](https://githubroast.dev/api/card/bilbillm)](https://githubroast.dev/u/bilbillm)
+<a href="https://ghfind.com/u/bilbillm?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/bilbillm?theme=dark&lang=zh" />
+    <img src="https://ghfind.com/api/card/mini/bilbillm?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
+  </picture>
+</a>
 <div align="center">
   <img height="165" src="https://github-readme-stats-six-lime-43.vercel.app/api?username=bilbillm&count_private=true&role=OWNER,COLLABORATOR,ORGANIZATION_MEMBER&hide=prs,issues&theme=github_dark_dimmed" />
   <img height="150" src="https://github-readme-stats-six-lime-43.vercel.app/api/top-langs/?username=bilbillm&layout=compact&langs_count=6&hide=CMake,JavaScript,Cuda,CSS,PowerShell,GLSL,Roff,Shell&theme=github_dark_dimmed" />
