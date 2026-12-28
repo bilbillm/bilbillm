@@ -25,67 +25,20 @@
 
 ---
 
-<!-- Tech Stack / 技术栈 -->
-### 技术栈 | Tech Stack
+<!-- On Making / 关于创造 -->
+<h3 align="center">关于创造 | On Making</h3>
 
-<p align="center">
-  <em>其实我只会 ChatGPT + Claude XD。下面这些大多是它俩会的。</em><br>
-  <em>My real core stack is ChatGPT + Claude XD. The rest is mostly what they can drive.</em>
-</p>
+<p align="center">我不会的东西很多，好在现在这不太影响我动手。</p>
 
-<p align="center">
-  <a href="https://chatgpt.com">
-    <img src="https://img.shields.io/badge/-ChatGPT-2d333b?style=flat&logo=openai&logoColor=adbac7&labelColor=22272e" alt="ChatGPT">
-  </a>
-  <a href="https://claude.ai">
-    <img src="https://img.shields.io/badge/-Claude-2d333b?style=flat&logo=anthropic&logoColor=adbac7&labelColor=22272e" alt="Claude">
-  </a>
-</p>
+<p align="center">有时候是一个医学工具，有时候是一个游戏模组，有时候只是为了验证一个凌晨三点冒出来的想法。</p>
 
-<p align="center">
-  <a href="https://vuejs.org">
-    <img src="https://img.shields.io/badge/-Vue%203-2d333b?style=flat&logo=vuedotjs&logoColor=adbac7&labelColor=22272e" alt="Vue 3">
-  </a>
-  <a href="https://www.typescriptlang.org">
-    <img src="https://img.shields.io/badge/-TypeScript-2d333b?style=flat&logo=typescript&logoColor=adbac7&labelColor=22272e" alt="TypeScript">
-  </a>
-  <a href="https://vite.dev">
-    <img src="https://img.shields.io/badge/-Vite-2d333b?style=flat&logo=vite&logoColor=adbac7&labelColor=22272e" alt="Vite">
-  </a>
-  <a href="https://www.python.org">
-    <img src="https://img.shields.io/badge/-Python-2d333b?style=flat&logo=python&logoColor=adbac7&labelColor=22272e" alt="Python">
-  </a>
-  <a href="https://fastapi.tiangolo.com">
-    <img src="https://img.shields.io/badge/-FastAPI-2d333b?style=flat&logo=fastapi&logoColor=adbac7&labelColor=22272e" alt="FastAPI">
-  </a>
-  <a href="https://nodejs.org">
-    <img src="https://img.shields.io/badge/-Node.js-2d333b?style=flat&logo=nodedotjs&logoColor=adbac7&labelColor=22272e" alt="Node.js">
-  </a>
-  <a href="https://expressjs.com">
-    <img src="https://img.shields.io/badge/-Express-2d333b?style=flat&logo=express&logoColor=adbac7&labelColor=22272e" alt="Express">
-  </a>
-  <a href="https://react.dev">
-    <img src="https://img.shields.io/badge/-React-2d333b?style=flat&logo=react&logoColor=adbac7&labelColor=22272e" alt="React">
-  </a>
-  <a href="https://nextjs.org">
-    <img src="https://img.shields.io/badge/-Next.js-2d333b?style=flat&logo=nextdotjs&logoColor=adbac7&labelColor=22272e" alt="Next.js">
-  </a>
-  <a href="https://www.java.com">
-    <img src="https://img.shields.io/badge/-Java-2d333b?style=flat&logo=openjdk&logoColor=adbac7&labelColor=22272e" alt="Java">
-  </a>
-  <a href="https://learn.microsoft.com/dotnet/csharp/">
-    <img src="https://img.shields.io/badge/-C%23-2d333b?style=flat&logo=csharp&logoColor=adbac7&labelColor=22272e" alt="C#">
-  </a>
-  <a href="https://go.dev">
-    <img src="https://img.shields.io/badge/-Go-2d333b?style=flat&logo=go&logoColor=adbac7&labelColor=22272e" alt="Go">
-  </a>
-  <a href="https://www.docker.com">
-    <img src="https://img.shields.io/badge/-Docker-2d333b?style=flat&logo=docker&logoColor=adbac7&labelColor=22272e" alt="Docker">
-  </a>
-  <a href="https://playwright.dev">
-    <img src="https://img.shields.io/badge/-Playwright-2d333b?style=flat&logo=playwright&logoColor=adbac7&labelColor=22272e" alt="Playwright">
-  </a>
-</p>
+<p align="center"><strong>至于技术栈？取决于今天想做什么。</strong></p>
+
+<p align="center"><em>There's a lot I don't know how to do. Fortunately, that rarely stops me these days.</em></p>
+
+<p align="center"><em>Sometimes it's a medical tool, sometimes a game mod, sometimes just a way to test an idea that popped into my head at 3 AM.</em></p>
+
+<p align="center"><strong><em>My tech stack? Depends on what I feel like building today.</em></strong></p>
 
 ---
 
