@@ -69,10 +69,6 @@
     </picture>
   </a>
 </div>
-<div align="center">
-  <img height="165" src="https://github-readme-stats-six-lime-43.vercel.app/api?username=bilbillm&count_private=true&role=OWNER,COLLABORATOR,ORGANIZATION_MEMBER&hide=prs,issues&theme=github_dark_dimmed" />
-  <img height="150" src="https://github-readme-stats-six-lime-43.vercel.app/api/top-langs/?username=bilbillm&layout=compact&langs_count=6&hide=CMake,JavaScript,Cuda,CSS,PowerShell,GLSL,Roff,Shell&theme=github_dark_dimmed" />
-</div>
 
 ---
 
